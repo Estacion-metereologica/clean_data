@@ -42,7 +42,7 @@ fechas:
   - tipo: '1'
     fecha: '2026-04-18'
   - tipo: '2'
-    fecha: '2026-12-13'
+    fecha: '2026-12-14'
   - tipo: '3'
     fecha: '2026-05-15'
 parte_responsable:
@@ -171,5 +171,5 @@ informacion_metadatos:
   - tipo: '1'
     fecha: '2026-05-15'
   - tipo: '2'
-    fecha: '2026-12-13'
+    fecha: '2026-12-14'
   conjunto_caracteres: '5'
