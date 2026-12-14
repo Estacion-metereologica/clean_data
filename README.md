@@ -13,7 +13,7 @@ ubicada en ESCOM, IPN, Ciudad de México, y publicados diariamente.
 | Resolución temporal | cada 15 minutos |
 | Registros esperados por día | 96 (muchos días tienen 95) |
 | Datos disponibles desde | 2026-04-18 |
-| Última actualización | 2026-12-13 |
+| Última actualización | 2026-12-14 |
 | Licencia | CC BY 4.0 |
 | Norma de metadatos | NTM-INEGI 2024 (2.0) |
 
